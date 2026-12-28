@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Fathul 👋
 
-<!--
-**fmuiin/fmuiin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I build AI and business systems that teams actually use.**
 
-Here are some ideas to get you started:
+Senior full-stack engineer and solution architect in Jakarta, building for the web since 2019. Most of my work lives in private repositories, so here is what it does.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've built
+- **[SelangkahLabs](https://selangkahlabs.com)**: my own SaaS for job skills. 850+ exercises in SQL, Python, AWS, AI and IELTS, graded in the browser.
+- **[TrustEvolveAI](https://github.com/fmuiin/trustevolveai)**: open-source safety testing for LLM apps. In active development.
+- **Life reinsurance core system**: claims processed about 40% faster, used daily by 30+ staff.
+- **Event ticketing platform**: 1,500+ registrations per event cycle.
+
+### Stack
+Laravel · TypeScript · Node.js · React · Vue · Python · PostgreSQL · Redis · Docker · AWS
+
+### Teaching
+I have mentored developers through Dicoding, Bangkit and Coding Camp.
+
+### Find me
+[Website](https://fmuiin.github.io) · [LinkedIn](https://www.linkedin.com/in/fmuiin14/) · [Threads (Indonesian)](https://www.threads.com/@techwithfathul)
