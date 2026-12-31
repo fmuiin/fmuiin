@@ -11,6 +11,26 @@ I start with the people who run the process, then design, build and ship the sys
 <a href="https://tickets.w.media"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ticketing-dark.svg"><img src="assets/ticketing-light.svg" width="340" alt="W.Media Ticketing: Event tickets and payments. 1,500+ registrations per event cycle."></picture></a>
 </p>
 
+### From landing pages to core systems
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/journey-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/journey-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+  <img src="assets/journey-light.svg" width="100%" alt="Career timeline from 2019 to now: Merry Riana Group, Web developer, 20+ landing pages for enrolment campaigns; Rynest Technology, Web developer, Four client projects, all on time; MNC Portal, Full-stack web developer, News sites with tens of millions of readers; W.Media, Senior software engineer, Ticketing: 1,500+ registrations per event cycle; Blips Life, Full-stack engineer, part-time contract, Reinsurance core used daily by 30+ staff; Arsata, Solution architect, project based, ERP and WhatsApp CRM for a licensing service.">
+</picture>
+
+### Inside SelangkahLabs
+
+I designed, built and run it on my own. Learners practise on real work cases, and their code runs and is graded in the browser.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/selangkahlabs-flow-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/selangkahlabs-flow-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/selangkahlabs-flow-dark.svg">
+  <img src="assets/selangkahlabs-flow-light.svg" width="100%" alt="How SelangkahLabs works. In the browser, learners write SQL or Python, run it with nothing to install, and are graded right away. A Node.js and Express API connects to PostgreSQL, accepts QRIS and bank transfer payments that open the membership, and issues PDF certificates with a verification link.">
+</picture>
+
 ### What I work with
 
 | Area | Tools |
